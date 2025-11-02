@@ -1,0 +1,27 @@
+2025-11-01 18:05:12.818697+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 where p1_0.id=? [42104-232]
+2025-11-01 18:05:12.974609+05:30 jdbc[5]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 where p1_0.id=? [42104-232]
+2025-11-01 18:05:13.563850+05:30 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.562850+05:30 jdbc[6]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.817300+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.867270+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.913243+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.944734+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
+2025-11-01 18:05:13.966720+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.available,p1_0.category,p1_0.desc,p1_0.name,p1_0.price,p1_0.quantity,p1_0.release_date from product p1_0 [42104-232]
